@@ -16,19 +16,6 @@ if (navToggle && navLinks) {
   });
 }
 
-// Blog article expand/collapse
-document.querySelectorAll(".blog-toggle").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const body = btn.nextElementSibling;
-    const expanded = btn.getAttribute("aria-expanded") === "true";
-    btn.setAttribute("aria-expanded", String(!expanded));
-    btn.textContent = expanded ? "Read note" : "Close note";
-    if (body) {
-      body.hidden = expanded;
-    }
-  });
-});
-
 // Subtle section reveal on scroll
 const revealEls = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {

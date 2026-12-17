@@ -6,16 +6,15 @@ A minimal, static personal developer portfolio built with vanilla HTML, CSS, and
 
 ```text
 ShreyasLoL.github.io/
-├── index.html   # Semantic page structure (Hero, About, Projects, Skills, Blog, Contact)
+├── index.html   # Semantic page structure (Hero, About, Projects, Skills, Contact)
 ├── styles.css   # Minimal typography, responsive grid layout, and subtle transitions
-├── script.js    # Mobile menu toggle, expandable blog notes, and scroll reveal
+├── script.js    # Mobile menu toggle and scroll reveal
 └── README.md    # Project structure and deployment guide
 ```
 
 ## Customization Placeholders
 
 - Update `YOUR_LINKEDIN_HANDLE` in `index.html` under the **Contact** section once your LinkedIn URL is finalized.
-- Add new `<article class="blog-item">` entries inside `#blog` in `index.html` as you publish new technical notes.
 
 ## Deployment (GitHub Pages)
 

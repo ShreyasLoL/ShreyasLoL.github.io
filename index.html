@@ -19,7 +19,6 @@
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#blog">Blog</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -141,52 +140,6 @@
             <li>Cybersecurity Fundamentals (placeholder)</li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <section id="blog" class="section container reveal">
-      <div class="section-head">
-        <h2>Blog</h2>
-        <p class="section-sub">Technical notes and learning logs.</p>
-      </div>
-      <div class="blog-list">
-        <article class="blog-item">
-          <div class="blog-meta">Dec 2026 · Systems Programming</div>
-          <h3>Building a Dynamic-Memory Line Editor in C</h3>
-          <p class="blog-excerpt">
-            Why a resizing array of <code>char*</code> pointers beats a linked list for random line
-            access, and how careful bounds checking prevents off-by-one bugs.
-          </p>
-          <button class="blog-toggle" type="button" aria-expanded="false">Read note</button>
-          <div class="blog-body" hidden>
-            <p>
-              In my C line editor, each line is heap-allocated and stored in a capacity-doubling
-              pointer array. While inserting or deleting shifts pointers in O(n), displaying and
-              searching stay cache-friendly with O(1) indexing. Writing local test cases before
-              refactoring caught edge cases like deleting from an empty buffer and reallocating
-              past initial capacity.
-            </p>
-          </div>
-        </article>
-
-        <article class="blog-item">
-          <div class="blog-meta">Dec 2026 · Algorithms</div>
-          <h3>From O(N × Q) to O(N + Q) with Difference Arrays</h3>
-          <p class="blog-excerpt">
-            How marking only range endpoints turns brute-force array updates into a single linear
-            prefix-sum pass.
-          </p>
-          <button class="blog-toggle" type="button" aria-expanded="false">Read note</button>
-          <div class="blog-body" hidden>
-            <p>
-              When solving HackerRank's Array Manipulation, updating every element between
-              <code>[a, b]</code> per query times out on large constraints. Storing
-              <code>+k</code> at <code>a</code> and <code>-k</code> at <code>b + 1</code>, then
-              computing a running prefix sum once at the end, cuts time complexity from O(N × Q)
-              down to O(N + Q).
-            </p>
-          </div>
-        </article>
       </div>
     </section>
 
