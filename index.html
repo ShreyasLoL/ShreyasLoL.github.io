@@ -10,7 +10,7 @@
 <body>
   <header class="site-header">
     <nav class="nav container" aria-label="Primary navigation">
-      <a class="brand" href="#home">shreyas<span>.</span></a>
+      <a class="brand" href="#home">Shreyas<span>.</span></a>
       <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
         <span></span>
         <span></span>
@@ -24,143 +24,193 @@
     </nav>
   </header>
 
-  <main>
-    <section id="home" class="hero container reveal">
-      <p class="eyebrow">B.Tech CSE Undergraduate · Systems &amp; Security</p>
-      <h1>Shreyas</h1>
-      <p class="hero-lead">
-        Computer Science and Engineering student focused on <strong>software engineering</strong>,
-        <strong>cybersecurity</strong>, <strong>systems programming</strong>, and
-        <strong>low-level computing</strong>.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">View Projects</a>
-        <a class="btn btn-ghost" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">GitHub</a>
-      </div>
+  <main class="container main-wrap">
+    <!-- Top Bento: Hero + Education/Focus -->
+    <section id="home" class="bento-grid bento-top" aria-label="Introduction">
+      <article class="bento-card span-8 hero-card enter" style="--delay: 0ms">
+        <div class="card-meta">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>B.Tech CSE · 3rd Semester</span>
+        </div>
+        <h1>Shreyas</h1>
+        <p class="hero-lead">
+          Computer Science and Engineering undergraduate focused on
+          <strong>software engineering</strong>, <strong>cybersecurity</strong>,
+          <strong>systems programming</strong>, and <strong>low-level computing</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">GitHub Profile</a>
+        </div>
+      </article>
+
+      <aside class="bento-card span-4 meta-card enter" style="--delay: 60ms">
+        <div>
+          <span class="eyebrow">Education</span>
+          <h2>REVA University</h2>
+          <p class="muted">B.Tech in Computer Science &amp; Engineering · <code>R25EI041</code></p>
+        </div>
+        <div class="stat-row">
+          <div class="stat">
+            <span class="stat-num">9</span>
+            <span class="stat-label">LeetCode C++</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3★</span>
+            <span class="stat-label">HackerRank</span>
+          </div>
+        </div>
+      </aside>
     </section>
 
-    <section id="about" class="section container reveal">
+    <!-- About & Focus Bento -->
+    <section id="about" class="section-block">
       <div class="section-head">
         <h2>About</h2>
       </div>
-      <div class="about-grid">
-        <p>
-          I am a 3rd-semester Computer Science and Engineering undergraduate at REVA University
-          (<code>R25EI041</code>), building a solid foundation in how software works close to the
-          machine—from manual memory management in C to efficient algorithmic problem-solving in C++.
-        </p>
-        <p>
-          My career objective is to work as a software or systems engineer where I can design
-          reliable, secure, and performance-critical software, contribute to open-source tooling,
-          and deepen my expertise in operating systems and application security.
-        </p>
+      <div class="bento-grid">
+        <article class="bento-card span-7 enter" style="--delay: 110ms">
+          <span class="eyebrow">Background</span>
+          <h3>Close to the machine</h3>
+          <p class="muted">
+            I focus on understanding how software operates beneath abstractions—from manual memory
+            management in C to writing tested, complexity-aware algorithms in C++. Every project is
+            documented, locally verified, and version-controlled on GitHub.
+          </p>
+        </article>
+
+        <article class="bento-card span-5 enter" style="--delay: 145ms">
+          <span class="eyebrow">Objective</span>
+          <h3>Systems &amp; Security Engineering</h3>
+          <p class="muted">
+            Seeking software or systems engineering internships where I can build reliable,
+            secure, and performance-critical software while deepening my foundation in OS internals
+            and application security.
+          </p>
+        </article>
       </div>
     </section>
 
-    <section id="projects" class="section container reveal">
+    <!-- Projects Bento -->
+    <section id="projects" class="section-block">
       <div class="section-head">
         <h2>Projects</h2>
-        <p class="section-sub">Selected repositories and coursework on GitHub.</p>
+        <span class="section-sub">Open-source coursework &amp; problem-solving repositories</span>
       </div>
-      <div class="projects-grid">
-        <article class="card">
-          <div class="card-top">
-            <span class="tag">C / Multi-Language</span>
-            <h3>Hello World &amp; Systems Foundations</h3>
-            <p>
-              Core coursework repository featuring starter implementations across C, C++, Java, and
-              Python, plus a terminal-based Line Editor in C using dynamic memory allocation.
+      <div class="bento-grid">
+        <a class="bento-card project-card span-6 enter" style="--delay: 175ms" href="https://github.com/ShreyasLoL/portfolioBuilding" target="_blank" rel="noopener">
+          <div class="card-body">
+            <div class="card-top-row">
+              <span class="tag">C / Multi-Language</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Hello World &amp; Line Editor in C</h3>
+            <p class="muted">
+              Multi-language starter setup (C, C++, Java, Python) alongside a terminal-based Line
+              Editor built in C with dynamic memory allocation (<code>malloc</code>/<code>realloc</code>),
+              file I/O, search, and word count.
             </p>
           </div>
-          <a class="card-link" href="https://github.com/ShreyasLoL/portfolioBuilding" target="_blank" rel="noopener">
-            github.com/ShreyasLoL/portfolioBuilding →
-          </a>
-        </article>
+          <span class="repo-url">github.com/ShreyasLoL/portfolioBuilding</span>
+        </a>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="tag">C++ / DSA</span>
+        <a class="bento-card project-card span-6 enter" style="--delay: 205ms" href="https://github.com/ShreyasLoL/leetcode-solutions" target="_blank" rel="noopener">
+          <div class="card-body">
+            <div class="card-top-row">
+              <span class="tag">C++ / DSA</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
             <h3>LeetCode Solutions</h3>
-            <p>
-              Structured repository of solved C++ LeetCode problems across arrays, strings,
-              linked lists, and binary search—complete with local test cases and Big-O notes.
+            <p class="muted">
+              9 solved C++ problems across Arrays &amp; Strings, Basic Algorithms, and Linked Lists,
+              complete with local test assertions, complexity notes, Accepted screenshots, and a
+              progress tracker.
             </p>
           </div>
-          <a class="card-link" href="https://github.com/ShreyasLoL/leetcode-solutions" target="_blank" rel="noopener">
-            github.com/ShreyasLoL/leetcode-solutions →
-          </a>
-        </article>
+          <span class="repo-url">github.com/ShreyasLoL/leetcode-solutions</span>
+        </a>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="tag">C++ / Algorithms</span>
-            <h3>HackerRank 3rd-Sem Portfolio</h3>
-            <p>
-              Commented C++ solutions for algorithmic challenges (including difference arrays and
-              tree isomorphism hashing) backed by a 3-Star Problem Solving badge.
+        <a class="bento-card project-card span-12 enter" style="--delay: 230ms" href="https://github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio" target="_blank" rel="noopener">
+          <div class="card-body">
+            <div class="card-top-row">
+              <span class="tag">C++ / Algorithms</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>HackerRank 3rd-Semester Portfolio</h3>
+            <p class="muted">
+              6 commented C++ solutions—including difference-array range updates and AHU tree
+              isomorphism hashing—paired with Big-O analysis and a 3-Star Problem Solving badge.
             </p>
           </div>
-          <a class="card-link" href="https://github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio" target="_blank" rel="noopener">
-            github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio →
-          </a>
-        </article>
+          <span class="repo-url">github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio</span>
+        </a>
       </div>
     </section>
 
-    <section id="skills" class="section container reveal">
+    <!-- Skills Bento -->
+    <section id="skills" class="section-block">
       <div class="section-head">
         <h2>Technical Skills</h2>
       </div>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h3>Languages</h3>
-          <ul>
-            <li>C</li>
-            <li>C++</li>
-            <li>Python</li>
-            <li>Java</li>
-            <li>HTML, CSS, JavaScript</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Systems &amp; Core CS</h3>
-          <ul>
-            <li>Memory Management (<code>malloc</code> / <code>realloc</code>)</li>
-            <li>Data Structures &amp; Algorithms</li>
-            <li>Time &amp; Space Complexity Analysis</li>
-            <li>File I/O &amp; CLI Tooling</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Tools &amp; Security</h3>
-          <ul>
-            <li>Git &amp; GitHub</li>
-            <li>GCC / Clang</li>
-            <li>VS Code</li>
-            <li>Cybersecurity Fundamentals (placeholder)</li>
-          </ul>
-        </div>
+      <div class="bento-grid">
+        <article class="bento-card span-4">
+          <span class="eyebrow">Languages</span>
+          <div class="pill-list">
+            <span class="pill">C</span>
+            <span class="pill">C++</span>
+            <span class="pill">Python</span>
+            <span class="pill">Java</span>
+            <span class="pill">HTML / CSS</span>
+            <span class="pill">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="bento-card span-4">
+          <span class="eyebrow">Systems &amp; Core CS</span>
+          <div class="pill-list">
+            <span class="pill">Memory Management</span>
+            <span class="pill">Data Structures</span>
+            <span class="pill">Algorithms &amp; Big-O</span>
+            <span class="pill">File I/O &amp; CLI</span>
+          </div>
+        </article>
+
+        <article class="bento-card span-4">
+          <span class="eyebrow">Tooling &amp; Security</span>
+          <div class="pill-list">
+            <span class="pill">Git &amp; GitHub</span>
+            <span class="pill">GCC / Clang</span>
+            <span class="pill">VS Code</span>
+            <span class="pill">Cybersecurity (placeholder)</span>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="contact" class="section container reveal">
+    <!-- Contact Bento -->
+    <section id="contact" class="section-block">
       <div class="section-head">
         <h2>Contact</h2>
-        <p class="section-sub">Open to internships, systems projects, and technical discussions.</p>
+        <span class="section-sub">Open to internships, systems projects, and engineering discussions</span>
       </div>
-      <div class="contact-links">
-        <a class="contact-card" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">
-          <span class="contact-label">GitHub</span>
-          <span class="contact-value">github.com/ShreyasLoL</span>
+      <div class="bento-grid">
+        <a class="bento-card contact-card span-4" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">
+          <span class="eyebrow">GitHub</span>
+          <span class="contact-value">github.com/ShreyasLoL ↗</span>
         </a>
-        <a class="contact-card" href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="_blank" rel="noopener">
-          <span class="contact-label">LinkedIn</span>
-          <span class="contact-value">linkedin.com/in/YOUR_LINKEDIN_HANDLE</span>
+
+        <a class="bento-card contact-card span-4" href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="_blank" rel="noopener">
+          <span class="eyebrow">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/YOUR_LINKEDIN_HANDLE ↗</span>
         </a>
-        <a class="contact-card" href="mailto:shreyasisutrave.06@gmail.com">
-          <span class="contact-label">Email</span>
-          <span class="contact-value">shreyasisutrave.06@gmail.com</span>
-        </a>
+
+        <div class="bento-card contact-card span-4 email-card">
+          <div>
+            <span class="eyebrow">Email</span>
+            <a class="contact-value" href="mailto:shreyasisutrave.06@gmail.com">shreyasisutrave.06@gmail.com</a>
+          </div>
+          <button class="copy-btn" type="button" data-copy="shreyasisutrave.06@gmail.com">Copy</button>
+        </div>
       </div>
     </section>
   </main>

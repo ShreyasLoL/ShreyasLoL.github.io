@@ -16,22 +16,20 @@ if (navToggle && navLinks) {
   });
 }
 
-// Subtle section reveal on scroll
-const revealEls = document.querySelectorAll(".reveal");
-if ("IntersectionObserver" in window) {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.08 }
-  );
-
-  revealEls.forEach((el) => observer.observe(el));
-} else {
-  revealEls.forEach((el) => el.classList.add("is-visible"));
+// Instant copy-to-clipboard feedback for email
+const copyBtn = document.querySelector(".copy-btn");
+if (copyBtn) {
+  copyBtn.addEventListener("click", async () => {
+    const text = copyBtn.getAttribute("data-copy");
+    if (!text) return;
+    try {
+      await navigator.clipboard.writeText(text);
+      copyBtn.textContent = "Copied";
+      setTimeout(() => {
+        copyBtn.textContent = "Copy";
+      }, 1600);
+    } catch {
+      copyBtn.textContent = "Copy";
+    }
+  });
 }
