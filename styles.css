@@ -1,12 +1,19 @@
 :root {
-  --bg: #f6f6f7;
+  --bg: #f8f7f4;
   --surface: #ffffff;
-  --surface-subtle: #f1f1f3;
-  --text: #111113;
-  --muted: #52525b;
-  --border: #e4e4e7;
-  --border-strong: #a1a1aa;
-  --accent: #111113;
+  --surface-subtle: #f1efe9;
+  --text: #111318;
+  --muted: #525866;
+  --border: #e5e2da;
+  --border-strong: #9ca3af;
+  --accent: #3b5bdb;
+  --accent-hover: #2f49c6;
+  --cobalt: #3b5bdb;
+  --cobalt-soft: #edf2ff;
+  --teal: #0d9488;
+  --teal-soft: #e6fcf5;
+  --amber: #d97706;
+  --amber-soft: #fffbeb;
   --green: #16a34a;
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -66,7 +73,7 @@ code {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(246, 246, 247, 0.88);
+  background: rgba(248, 247, 244, 0.88);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
@@ -85,7 +92,7 @@ code {
 }
 
 .brand span {
-  color: var(--muted);
+  color: var(--cobalt);
 }
 
 .nav-links {
@@ -268,7 +275,7 @@ code {
 }
 
 .btn-primary:hover {
-  background: #27272a;
+  background: var(--accent-hover);
 }
 
 .btn-ghost {
@@ -307,11 +314,34 @@ code {
   margin-top: 0.75rem;
   font-family: var(--mono);
   font-size: 0.76rem;
-  color: var(--text);
-  background: var(--surface-subtle);
-  border: 1px solid var(--border);
+  color: var(--cobalt);
+  background: var(--cobalt-soft);
+  border: 1px solid #dbe4ff;
   padding: 0.25rem 0.6rem;
   border-radius: 6px;
+}
+
+.stat-cobalt { color: var(--cobalt); }
+.stat-teal { color: var(--teal); }
+
+.visual-card {
+  padding: 0;
+  overflow: hidden;
+  max-height: 280px;
+}
+
+.visual-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 350ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .visual-card:hover img {
+    transform: scale(1.02);
+  }
 }
 
 .stat-row {
@@ -356,6 +386,21 @@ code {
   padding: 0.2rem 0.55rem;
   border-radius: 6px;
   transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+}
+
+.tag-cobalt {
+  color: var(--cobalt);
+  background: var(--cobalt-soft);
+}
+
+.tag-teal {
+  color: var(--teal);
+  background: var(--teal-soft);
+}
+
+.tag-amber {
+  color: var(--amber);
+  background: var(--amber-soft);
 }
 
 .arrow {

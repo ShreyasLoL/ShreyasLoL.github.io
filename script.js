@@ -102,14 +102,18 @@ if (canvas) {
           const px = x + Math.cos(angle) * push;
           const py = y + Math.sin(angle) * push;
 
-          // Subtle micro-dash elongation + crisp slate/indigo tint near cursor
+          // Subtle micro-dash elongation + Antigravity-inspired multi-hue tint near cursor
           const dashLen = BASE_RADIUS * 2 + ease * 4.5;
-          const alpha = 0.12 + ease * 0.42;
+          const alpha = 0.14 + ease * 0.48;
+          const ratio = Math.min(Math.max(x / Math.max(width, 1), 0), 1);
+          const rCol = Math.round(217 * (1 - ratio) + 59 * ratio);
+          const gCol = Math.round(119 * (1 - ratio) + 91 * ratio);
+          const bCol = Math.round(6 * (1 - ratio) + 219 * ratio);
 
           ctx.save();
           ctx.translate(px, py);
           ctx.rotate(angle);
-          ctx.fillStyle = `rgba(59, 91, 219, ${alpha.toFixed(3)})`;
+          ctx.fillStyle = `rgba(${rCol}, ${gCol}, ${bCol}, ${alpha.toFixed(3)})`;
           ctx.beginPath();
           ctx.roundRect(-dashLen / 2, -BASE_RADIUS, dashLen, BASE_RADIUS * 2, BASE_RADIUS);
           ctx.fill();
