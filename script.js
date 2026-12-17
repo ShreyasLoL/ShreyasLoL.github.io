@@ -102,9 +102,9 @@ if (canvas) {
           const px = x + Math.cos(angle) * push;
           const py = y + Math.sin(angle) * push;
 
-          // Subtle micro-dash elongation + Antigravity-inspired multi-hue tint near cursor
-          const dashLen = BASE_RADIUS * 2 + ease * 4.5;
-          const alpha = 0.14 + ease * 0.48;
+          // Subtle micro-dash elongation + Antigravity-inspired multi-hue highlight near cursor
+          const dashLen = BASE_RADIUS * 2 + ease * 5.5;
+          const alpha = 0.16 + ease * 0.62;
           const ratio = Math.min(Math.max(x / Math.max(width, 1), 0), 1);
           const rCol = Math.round(217 * (1 - ratio) + 59 * ratio);
           const gCol = Math.round(119 * (1 - ratio) + 91 * ratio);

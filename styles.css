@@ -58,7 +58,16 @@ code {
   padding: 0 1.25rem;
 }
 
-/* Background spring dot matrix */
+/* Dim full-page background artwork + interactive dot matrix */
+.bg-artwork {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("assets/hero-visual.jpg") center / cover no-repeat;
+  opacity: 0.08;
+  pointer-events: none;
+}
+
 #dot-matrix {
   position: fixed;
   inset: 0;
@@ -176,7 +185,8 @@ code {
 .span-12 { grid-column: span 12; }
 
 .bento-card {
-  background: var(--surface);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.4rem;
@@ -323,26 +333,6 @@ code {
 
 .stat-cobalt { color: var(--cobalt); }
 .stat-teal { color: var(--teal); }
-
-.visual-card {
-  padding: 0;
-  overflow: hidden;
-  max-height: 280px;
-}
-
-.visual-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 350ms var(--ease-out);
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .visual-card:hover img {
-    transform: scale(1.02);
-  }
-}
 
 .stat-row {
   display: grid;
