@@ -334,6 +334,45 @@ code {
 .stat-cobalt { color: var(--cobalt); }
 .stat-teal { color: var(--teal); }
 
+/* Experience Cards */
+.exp-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.exp-org {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.gdg-logo {
+  flex-shrink: 0;
+}
+
+.exp-org h3 {
+  margin-bottom: 0.15rem;
+}
+
+.exp-place {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.present-pill {
+  flex-shrink: 0;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--teal);
+  background: var(--teal-soft);
+  border: 1px solid #c3fae8;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
 .stat-row {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
