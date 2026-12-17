@@ -6,15 +6,11 @@ A minimal, Bento-grid personal developer portfolio built with vanilla HTML, CSS,
 
 ```text
 ShreyasLoL.github.io/
-├── index.html   # Bento-grid layout (Hero, Education/Stats, About, Projects, Skills, Contact)
+├── index.html   # Bento-grid layout (Home, Education/Proof, About, Projects, Skills, Contact)
 ├── styles.css   # Minimal typography, Bento grid, custom ease-out transitions, reduced-motion
 ├── script.js    # Mobile navigation toggle and clipboard copy feedback
 └── README.md    # Project structure and deployment guide
 ```
-
-## Customization Placeholders
-
-- Replace `Cybersecurity (placeholder)` in `index.html` with specific security tools or coursework as you add them.
 
 ## Deployment (GitHub Pages)
 

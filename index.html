@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shreyas — Developer Portfolio</title>
-  <meta name="description" content="Personal developer portfolio of Shreyas, a Computer Science and Engineering undergraduate interested in software engineering, cybersecurity, systems programming, and low-level computing." />
+  <title>Shreyas | Portfolio</title>
+  <meta name="description" content="Portfolio of Shreyas I Sutrave — B.Tech CSE-IoT & Cybersecurity undergraduate at REVA University focused on reverse engineering, systems programming, and low-level computing." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -16,6 +16,7 @@
         <span></span>
       </button>
       <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -25,30 +26,32 @@
   </header>
 
   <main class="container main-wrap">
-    <!-- Top Bento: Hero + Education/Focus -->
+    <!-- Top Bento: Hero + Education & Proof -->
     <section id="home" class="bento-grid bento-top" aria-label="Introduction">
       <article class="bento-card span-8 hero-card enter" style="--delay: 0ms">
         <div class="card-meta">
           <span class="status-dot" aria-hidden="true"></span>
-          <span>B.Tech CSE · 3rd Semester</span>
+          <span>Reverse Engineer · B.Tech CSE-IoT &amp; Cybersecurity</span>
         </div>
-        <h1>Shreyas</h1>
+        <h1>Shreyas I Sutrave</h1>
         <p class="hero-lead">
-          Computer Science and Engineering undergraduate focused on
-          <strong>software engineering</strong>, <strong>cybersecurity</strong>,
-          <strong>systems programming</strong>, and <strong>low-level computing</strong>.
+          Computer Science undergraduate at REVA University building
+          <strong>low-level C++20 engines</strong>, <strong>systems tools</strong>, and
+          <strong>keyboard-first web software</strong>—reading systems for what they're not saying.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">View Projects</a>
-          <a class="btn btn-ghost" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">GitHub Profile</a>
+          <a class="btn btn-primary" href="#projects">Explore Projects</a>
+          <a class="btn btn-ghost" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/shreyasis-5a87722b9/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </article>
 
       <aside class="bento-card span-4 meta-card enter" style="--delay: 60ms">
         <div>
-          <span class="eyebrow">Education</span>
+          <span class="eyebrow">Education &amp; Proof</span>
           <h2>REVA University</h2>
-          <p class="muted">B.Tech in Computer Science &amp; Engineering · <code>R25EI041</code></p>
+          <p class="muted">B.Tech CSE-IoT · Cybersecurity · Class of 2029 · <code>R25EI041</code></p>
+          <p class="proof-pill">CyberX · 2026 · RNSIT</p>
         </div>
         <div class="stat-row">
           <div class="stat">
@@ -63,29 +66,30 @@
       </aside>
     </section>
 
-    <!-- About & Focus Bento -->
+    <!-- About Bento -->
     <section id="about" class="section-block">
       <div class="section-head">
         <h2>About</h2>
+        <span class="section-sub">Education, engineering focus, and career objectives</span>
       </div>
       <div class="bento-grid">
-        <article class="bento-card span-7 enter" style="--delay: 110ms">
-          <span class="eyebrow">Background</span>
-          <h3>Close to the machine</h3>
+        <article class="bento-card span-7 enter" style="--delay: 105ms">
+          <span class="eyebrow">Focus</span>
+          <h3>Systems, Low-Level Computing &amp; Security</h3>
           <p class="muted">
-            I focus on understanding how software operates beneath abstractions—from manual memory
-            management in C to writing tested, complexity-aware algorithms in C++. Every project is
-            documented, locally verified, and version-controlled on GitHub.
+            I gravitate toward how software behaves close to the hardware: lock-free SPSC vs. mutex
+            latency benchmarks in C++20, dynamic memory management in C, and reverse engineering
+            binaries and protocols to understand edge-case behavior.
           </p>
         </article>
 
-        <article class="bento-card span-5 enter" style="--delay: 145ms">
+        <article class="bento-card span-5 enter" style="--delay: 140ms">
           <span class="eyebrow">Objective</span>
-          <h3>Systems &amp; Security Engineering</h3>
+          <h3>Software &amp; Systems Engineering</h3>
           <p class="muted">
-            Seeking software or systems engineering internships where I can build reliable,
-            secure, and performance-critical software while deepening my foundation in OS internals
-            and application security.
+            Looking for software, systems, or security engineering internships where I can ship
+            deterministic, well-tested code, learn from rigorous code reviews, and build real-world
+            tooling.
           </p>
         </article>
       </div>
@@ -95,54 +99,83 @@
     <section id="projects" class="section-block">
       <div class="section-head">
         <h2>Projects</h2>
-        <span class="section-sub">Open-source coursework &amp; problem-solving repositories</span>
+        <span class="section-sub">Flagship builds and coursework repositories on GitHub</span>
       </div>
       <div class="bento-grid">
-        <a class="bento-card project-card span-6 enter" style="--delay: 175ms" href="https://github.com/ShreyasLoL/portfolioBuilding" target="_blank" rel="noopener">
+        <a class="bento-card project-card span-7 enter" style="--delay: 170ms" href="https://github.com/ShreyasLoL/Basalt" target="_blank" rel="noopener">
           <div class="card-body">
             <div class="card-top-row">
-              <span class="tag">C / Multi-Language</span>
+              <span class="tag">C++20 · Simulation · 2026</span>
               <span class="arrow" aria-hidden="true">↗</span>
             </div>
-            <h3>Hello World &amp; Line Editor in C</h3>
+            <h3>Basalt — Market Simulator &amp; Research Engine</h3>
             <p class="muted">
-              Multi-language starter setup (C, C++, Java, Python) alongside a terminal-based Line
-              Editor built in C with dynamic memory allocation (<code>malloc</code>/<code>realloc</code>),
-              file I/O, search, and word count.
+              Local-first C++20 price-time priority matching engine supporting limit/market orders,
+              partial fills, pre-trade risk kill switches, causal backtesting, append-only event
+              replay, SPSC vs. mutex latency benchmarks, and a local MCP interface.
             </p>
           </div>
-          <span class="repo-url">github.com/ShreyasLoL/portfolioBuilding</span>
+          <span class="repo-url">github.com/ShreyasLoL/Basalt</span>
         </a>
 
-        <a class="bento-card project-card span-6 enter" style="--delay: 205ms" href="https://github.com/ShreyasLoL/leetcode-solutions" target="_blank" rel="noopener">
+        <a class="bento-card project-card span-5 enter" style="--delay: 200ms" href="https://github.com/ShreyasLoL/TeneT" target="_blank" rel="noopener">
           <div class="card-body">
             <div class="card-top-row">
-              <span class="tag">C++ / DSA</span>
+              <span class="tag">TypeScript · Next.js · 2026</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>TeneT — Personal Command Dashboard</h3>
+            <p class="muted">
+              Unified dashboard for academics, training, and daily progress built around a live
+              black-hole canvas stage and keyboard-first navigation.
+            </p>
+          </div>
+          <span class="repo-url">github.com/ShreyasLoL/TeneT</span>
+        </a>
+
+        <a class="bento-card project-card span-4 enter" style="--delay: 225ms" href="https://github.com/ShreyasLoL/leetcode-solutions" target="_blank" rel="noopener">
+          <div class="card-body">
+            <div class="card-top-row">
+              <span class="tag">C++ · DSA</span>
               <span class="arrow" aria-hidden="true">↗</span>
             </div>
             <h3>LeetCode Solutions</h3>
             <p class="muted">
-              9 solved C++ problems across Arrays &amp; Strings, Basic Algorithms, and Linked Lists,
-              complete with local test assertions, complexity notes, Accepted screenshots, and a
-              progress tracker.
+              9 solved C++ problems across arrays, strings, linked lists, and binary search with
+              local assertions, Big-O notes, and Accepted screenshots.
             </p>
           </div>
           <span class="repo-url">github.com/ShreyasLoL/leetcode-solutions</span>
         </a>
 
-        <a class="bento-card project-card span-12 enter" style="--delay: 230ms" href="https://github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio" target="_blank" rel="noopener">
+        <a class="bento-card project-card span-4 enter" style="--delay: 245ms" href="https://github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio" target="_blank" rel="noopener">
           <div class="card-body">
             <div class="card-top-row">
-              <span class="tag">C++ / Algorithms</span>
+              <span class="tag">C++ · 3★ Badge</span>
               <span class="arrow" aria-hidden="true">↗</span>
             </div>
-            <h3>HackerRank 3rd-Semester Portfolio</h3>
+            <h3>HackerRank Portfolio</h3>
             <p class="muted">
-              6 commented C++ solutions—including difference-array range updates and AHU tree
-              isomorphism hashing—paired with Big-O analysis and a 3-Star Problem Solving badge.
+              6 commented C++ solutions (difference arrays, AHU tree isomorphism hashing) backed by a
+              3-Star Problem Solving badge.
             </p>
           </div>
           <span class="repo-url">github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio</span>
+        </a>
+
+        <a class="bento-card project-card span-4 enter" style="--delay: 265ms" href="https://github.com/ShreyasLoL/portfolioBuilding" target="_blank" rel="noopener">
+          <div class="card-body">
+            <div class="card-top-row">
+              <span class="tag">C · Multi-Language</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Hello World &amp; C Line Editor</h3>
+            <p class="muted">
+              Starter programs in C, C++, Java, and Python plus a dynamic-memory terminal Line
+              Editor with file I/O, search, and word count.
+            </p>
+          </div>
+          <span class="repo-url">github.com/ShreyasLoL/portfolioBuilding</span>
         </a>
       </div>
     </section>
@@ -151,37 +184,40 @@
     <section id="skills" class="section-block">
       <div class="section-head">
         <h2>Technical Skills</h2>
+        <span class="section-sub">Languages, systems foundations, and tooling</span>
       </div>
       <div class="bento-grid">
         <article class="bento-card span-4">
           <span class="eyebrow">Languages</span>
           <div class="pill-list">
             <span class="pill">C</span>
-            <span class="pill">C++</span>
+            <span class="pill">C++20</span>
+            <span class="pill">TypeScript</span>
             <span class="pill">Python</span>
             <span class="pill">Java</span>
-            <span class="pill">HTML / CSS</span>
-            <span class="pill">JavaScript</span>
+            <span class="pill">HTML / CSS / JS</span>
           </div>
         </article>
 
         <article class="bento-card span-4">
-          <span class="eyebrow">Systems &amp; Core CS</span>
+          <span class="eyebrow">Systems &amp; Security</span>
           <div class="pill-list">
+            <span class="pill">Reverse Engineering</span>
+            <span class="pill">Cybersecurity &amp; IoT</span>
             <span class="pill">Memory Management</span>
-            <span class="pill">Data Structures</span>
-            <span class="pill">Algorithms &amp; Big-O</span>
-            <span class="pill">File I/O &amp; CLI</span>
+            <span class="pill">Lock-Free SPSC</span>
+            <span class="pill">Data Structures &amp; Big-O</span>
           </div>
         </article>
 
         <article class="bento-card span-4">
-          <span class="eyebrow">Tooling &amp; Security</span>
+          <span class="eyebrow">Frameworks &amp; Tools</span>
           <div class="pill-list">
+            <span class="pill">Next.js</span>
             <span class="pill">Git &amp; GitHub</span>
             <span class="pill">GCC / Clang</span>
             <span class="pill">VS Code</span>
-            <span class="pill">Cybersecurity (placeholder)</span>
+            <span class="pill">MCP Tooling</span>
           </div>
         </article>
       </div>
@@ -191,7 +227,7 @@
     <section id="contact" class="section-block">
       <div class="section-head">
         <h2>Contact</h2>
-        <span class="section-sub">Open to internships, systems projects, and engineering discussions</span>
+        <span class="section-sub">Open to internships, systems projects, and security research</span>
       </div>
       <div class="bento-grid">
         <a class="bento-card contact-card span-4" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">
@@ -216,7 +252,7 @@
   </main>
 
   <footer class="site-footer container">
-    <span>Shreyas · B.Tech CSE</span>
+    <span>Shreyas I Sutrave · REVA University</span>
     <span>Built with HTML, CSS &amp; JavaScript</span>
   </footer>
 
