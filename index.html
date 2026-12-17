@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreyas — Developer Portfolio</title>
+  <meta name="description" content="Personal developer portfolio of Shreyas, a Computer Science and Engineering undergraduate interested in software engineering, cybersecurity, systems programming, and low-level computing." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home">shreyas<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container reveal">
+      <p class="eyebrow">B.Tech CSE Undergraduate · Systems &amp; Security</p>
+      <h1>Shreyas</h1>
+      <p class="hero-lead">
+        Computer Science and Engineering student focused on <strong>software engineering</strong>,
+        <strong>cybersecurity</strong>, <strong>systems programming</strong>, and
+        <strong>low-level computing</strong>.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+      <div class="about-grid">
+        <p>
+          I am a 3rd-semester Computer Science and Engineering undergraduate at REVA University
+          (<code>R25EI041</code>), building a solid foundation in how software works close to the
+          machine—from manual memory management in C to efficient algorithmic problem-solving in C++.
+        </p>
+        <p>
+          My career objective is to work as a software or systems engineer where I can design
+          reliable, secure, and performance-critical software, contribute to open-source tooling,
+          and deepen my expertise in operating systems and application security.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p class="section-sub">Selected repositories and coursework on GitHub.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">C / Multi-Language</span>
+            <h3>Hello World &amp; Systems Foundations</h3>
+            <p>
+              Core coursework repository featuring starter implementations across C, C++, Java, and
+              Python, plus a terminal-based Line Editor in C using dynamic memory allocation.
+            </p>
+          </div>
+          <a class="card-link" href="https://github.com/ShreyasLoL/portfolioBuilding" target="_blank" rel="noopener">
+            github.com/ShreyasLoL/portfolioBuilding →
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">C++ / DSA</span>
+            <h3>LeetCode Solutions</h3>
+            <p>
+              Structured repository of solved C++ LeetCode problems across arrays, strings,
+              linked lists, and binary search—complete with local test cases and Big-O notes.
+            </p>
+          </div>
+          <a class="card-link" href="https://github.com/ShreyasLoL/leetcode-solutions" target="_blank" rel="noopener">
+            github.com/ShreyasLoL/leetcode-solutions →
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">C++ / Algorithms</span>
+            <h3>HackerRank 3rd-Sem Portfolio</h3>
+            <p>
+              Commented C++ solutions for algorithmic challenges (including difference arrays and
+              tree isomorphism hashing) backed by a 3-Star Problem Solving badge.
+            </p>
+          </div>
+          <a class="card-link" href="https://github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio" target="_blank" rel="noopener">
+            github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <div class="section-head">
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul>
+            <li>C</li>
+            <li>C++</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>HTML, CSS, JavaScript</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Systems &amp; Core CS</h3>
+          <ul>
+            <li>Memory Management (<code>malloc</code> / <code>realloc</code>)</li>
+            <li>Data Structures &amp; Algorithms</li>
+            <li>Time &amp; Space Complexity Analysis</li>
+            <li>File I/O &amp; CLI Tooling</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools &amp; Security</h3>
+          <ul>
+            <li>Git &amp; GitHub</li>
+            <li>GCC / Clang</li>
+            <li>VS Code</li>
+            <li>Cybersecurity Fundamentals (placeholder)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="section container reveal">
+      <div class="section-head">
+        <h2>Blog</h2>
+        <p class="section-sub">Technical notes and learning logs.</p>
+      </div>
+      <div class="blog-list">
+        <article class="blog-item">
+          <div class="blog-meta">Dec 2026 · Systems Programming</div>
+          <h3>Building a Dynamic-Memory Line Editor in C</h3>
+          <p class="blog-excerpt">
+            Why a resizing array of <code>char*</code> pointers beats a linked list for random line
+            access, and how careful bounds checking prevents off-by-one bugs.
+          </p>
+          <button class="blog-toggle" type="button" aria-expanded="false">Read note</button>
+          <div class="blog-body" hidden>
+            <p>
+              In my C line editor, each line is heap-allocated and stored in a capacity-doubling
+              pointer array. While inserting or deleting shifts pointers in O(n), displaying and
+              searching stay cache-friendly with O(1) indexing. Writing local test cases before
+              refactoring caught edge cases like deleting from an empty buffer and reallocating
+              past initial capacity.
+            </p>
+          </div>
+        </article>
+
+        <article class="blog-item">
+          <div class="blog-meta">Dec 2026 · Algorithms</div>
+          <h3>From O(N × Q) to O(N + Q) with Difference Arrays</h3>
+          <p class="blog-excerpt">
+            How marking only range endpoints turns brute-force array updates into a single linear
+            prefix-sum pass.
+          </p>
+          <button class="blog-toggle" type="button" aria-expanded="false">Read note</button>
+          <div class="blog-body" hidden>
+            <p>
+              When solving HackerRank's Array Manipulation, updating every element between
+              <code>[a, b]</code> per query times out on large constraints. Storing
+              <code>+k</code> at <code>a</code> and <code>-k</code> at <code>b + 1</code>, then
+              computing a running prefix sum once at the end, cuts time complexity from O(N × Q)
+              down to O(N + Q).
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p class="section-sub">Open to internships, systems projects, and technical discussions.</p>
+      </div>
+      <div class="contact-links">
+        <a class="contact-card" href="https://github.com/ShreyasLoL" target="_blank" rel="noopener">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/ShreyasLoL</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="_blank" rel="noopener">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/YOUR_LINKEDIN_HANDLE</span>
+        </a>
+        <a class="contact-card" href="mailto:shreyasisutrave.06@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">shreyasisutrave.06@gmail.com</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span>Shreyas · B.Tech CSE</span>
+    <span>Built with HTML, CSS &amp; JavaScript</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
