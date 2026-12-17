@@ -14,7 +14,6 @@ ShreyasLoL.github.io/
 
 ## Customization Placeholders
 
-- Update `YOUR_LINKEDIN_HANDLE` in `index.html` under the **Contact** section once your LinkedIn URL is finalized.
 - Replace `Cybersecurity (placeholder)` in `index.html` with specific security tools or coursework as you add them.
 
 ## Deployment (GitHub Pages)
